@@ -1,0 +1,1 @@
+{"mappings":"AAAA,MAAM,MAAM,SAAS,cAAc,CAAC;AAEpC,IAAI,gBAAgB,CAAC,SAAS;IAC5B,MAAM;AACR","sources":["src/index.js"],"sourcesContent":["const btn = document.getElementById(\"btn\");\n\nbtn.addEventListener(\"click\", () => {\n  alert(\"Parcel jalan! 🚀\");\n});\n"],"names":[],"version":3,"file":"parcel-app.579125c3.js.map","sourceRoot":"/__parcel_source_root/"}

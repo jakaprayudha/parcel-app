@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;;;AAQA","sources":["src/style.css"],"sourcesContent":["body {\n  font-family: Arial;\n  text-align: center;\n  margin-top: 50px;\n  background: #111;\n  color: white;\n}\n\nbutton {\n  padding: 10px 20px;\n  font-size: 18px;\n}\n"],"names":[],"version":3,"file":"parcel-app.2cdaf7bc.css.map","sourceRoot":"/__parcel_source_root/"}

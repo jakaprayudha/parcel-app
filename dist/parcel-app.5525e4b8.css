@@ -1,0 +1,66 @@
+body {
+  color: #fff;
+  background: #0f172a;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #020617;
+  padding: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #22c55e;
+  border: none;
+  padding: 12px 20px;
+}
+
+.features {
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  display: flex;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact input {
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 220px;
+  margin-right: 10px;
+  padding: 12px 15px;
+}
+
+.contact button {
+  color: #fff;
+  cursor: pointer;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  transition: all .3s;
+}
+
+.contact button:hover {
+  background: #16a34a;
+}
+/*# sourceMappingURL=parcel-app.5525e4b8.css.map */
